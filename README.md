@@ -4,7 +4,7 @@
 🎓 M.Sc. Automation & IT @ **TH Köln** — graduating spring 2027
 📍 Based in Wolfsburg, Germany | Open to full-time roles & PhD positions across DACH
 🗣️ Languages: **German (B2)** · **English (C1)** · **Arabic (native)**
-💼 [LinkedIn](https://www.linkedin.com/in/mohamed-shattat-55abc545b7a287)
+💼 [LinkedIn](https://www.linkedin.com/in/mohamed-shattat)
 
 ---
 
@@ -93,7 +93,7 @@
 
 ## 📫 Reach Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/mohamed-shattat-55abc545b7a287)
+- 💼 [LinkedIn](https://www.linkedin.com/in/mohamed-shattat)
 - 🐙 [GitHub](https://github.com/Raafat5566)
 
 _Open to **full-time roles and PhD positions** in Automation, Industrial AI, and Secure Industrial Communication across the DACH region._
