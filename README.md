@@ -2,7 +2,7 @@
 
 🔭 I build intelligent systems at the intersection of **industrial automation**, **secure communication**, and **AI**.
 🎓 M.Sc. Automation & IT @ **TH Köln** — graduating end of 2026
-📍 Based in Köln, Germany | Open to opportunities & internships across DACH
+📍 Based in Wolfsburg, Germany | Open to opportunities & internships across DACH
 🗣️ Languages: **German (B2)** · **English (C1)** · **Arabic (native)**
 💼 [LinkedIn](https://www.linkedin.com/in/mohamed-shattat-55abc545b7a287)
 
