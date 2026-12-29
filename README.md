@@ -1,8 +1,8 @@
 # Hi, I'm Mohamed Shattat — Automation & AI Engineer 👋
 
 🔭 I build intelligent systems at the intersection of **industrial automation**, **secure communication**, and **AI**.
-🎓 M.Sc. Automation & IT @ **TH Köln** — graduating end of 2026
-📍 Based in Wolfsburg, Germany | Open to opportunities & internships across DACH
+🎓 M.Sc. Automation & IT @ **TH Köln** — graduating spring 2027
+📍 Based in Wolfsburg, Germany | Open to full-time roles & PhD positions across DACH
 🗣️ Languages: **German (B2)** · **English (C1)** · **Arabic (native)**
 💼 [LinkedIn](https://www.linkedin.com/in/mohamed-shattat-55abc545b7a287)
 
@@ -67,7 +67,7 @@
 
 > **Bachelor Graduation Project** — An assistive smart wheelchair prototype controlled through EEG mental commands using Emotiv Insight, Python Cortex API integration, and an Arduino motor controller. The system maps trained brain signals to real-time wheelchair motion commands, enabling hands-free mobility for users with limited motor capability.
 >
-> 🏆 **1st Place** out of 150 competing graduation projects · Qualified for **IEEE Competition** · Received a **Grand Award**
+> 🏆 **2nd Place** among competing graduation projects · Qualified for **IEEE Competition** · Received a **Grand Award**
 >
 > **Stack:** C++ · Python · Arduino · Emotiv Insight · Cortex API · Node-RED
 
@@ -96,4 +96,4 @@
 - 💼 [LinkedIn](https://www.linkedin.com/in/mohamed-shattat-55abc545b7a287)
 - 🐙 [GitHub](https://github.com/Raafat5566)
 
-_Open to **Werkstudent, internship, thesis, and full-time** roles in Automation, Industrial AI, and Secure Industrial Communication across the DACH region._
+_Open to **full-time roles and PhD positions** in Automation, Industrial AI, and Secure Industrial Communication across the DACH region._
